@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a8679fa6432b554ab4a641d3ad80f69, type: 3}
+  m_Name: PrefabDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::PrefabDatabase
+  player: {fileID: 3846552295936092848, guid: 66afc6491bd64dd489e54c27cfb94fad, type: 3}
+  projectile: {fileID: 5619429978785373388, guid: 218bd76768b54e04e99c9747a9cd2ddc, type: 3}
+  enemyGrunt: {fileID: 7120415011438727700, guid: 8db8fe3b8730d714e8909c8ff2d81d6e, type: 3}
+  enemyShielder: {fileID: 1725020304360905748, guid: e9abc7309d84a7045aa69bef6261aa12, type: 3}
+  enemySniper: {fileID: 3802424325215412075, guid: 71ae2c387b953d44183a24034107f55f, type: 3}
+  bossCyclone: {fileID: 3447292437722783077, guid: 2c2b0d224b72dee4a9a81433f911c482, type: 3}
+  bossStomper: {fileID: 4925683041217418959, guid: 843ad348a66dcd54d82bf72272beecbd, type: 3}
+  towerRanger: {fileID: 8635033513516333792, guid: d9dede414e0891041a1515cd015bfc85, type: 3}
+  towerFrost: {fileID: 8608914658262065823, guid: f2e7dd52f4e2e2d4a9f0f9f111038b6f, type: 3}
+  towerFire: {fileID: 8959999123391282212, guid: 2ba4533094a81d4408d76fd9a3451015, type: 3}
+  towerSlot: {fileID: 3548943776100728383, guid: 9524b655b5debec408df649416acf084, type: 3}
+  resourceDrop: {fileID: 2328384016615887167, guid: e92b419bf84150046a934b2b687daecb, type: 3}
+  abilityCardDrop: {fileID: 5553503053284057889, guid: 58d8794856f3c804094e0f3cea9f6bfd, type: 3}
+  skinDrop: {fileID: 583371134911438919, guid: 837c4047a2ec5f846a446a6f4fe65983, type: 3}
+  arenaFloor: {fileID: 9094887276449709510, guid: 9d30d6f4ef0b37747a7c3acaef173992, type: 3}
+  arenaWall: {fileID: 2526378459266974721, guid: 95eedabe1155fec40b2358887e13bd40, type: 3}
+  arenaLight: {fileID: 1018715055203823166, guid: 44560b160d16fab4dbd6a7fbcf32d458, type: 3}
